@@ -1,7 +1,7 @@
 Welcome to the Unofficial-VirusTotal-Client wiki!
 
 Analyze suspicious files and URLs to detect types of malware
-antivirus scanners supported:
+# antivirus scanners supported:
 * AegisLab (AegisLab)
 * Agnitum (Agnitum)
 * AhnLab (V3)
