@@ -1,5 +1,10 @@
 
 Analyze suspicious files and URLs to detect types of malware
+is an application designed to offer you an alternative solution, by allowing you to quickly scan only the files that interest you on VirusTotal, which is an online service comprised of a multitude of antivirus scanners. The procedure is as simple as it can be, since all you need to do is select the desired document from your computer and upload it to the aforementioned website.
+
+The utility then displays the detection results, taking into consideration every antivirus engine provided by the service and notifying you about the name of the found threats. In addition, you can also scan URLs, in order to check a web page for possible malware before you open it in your web browser.
+
+
 * asynchronous
 * Scan files
 * Scan URLs
