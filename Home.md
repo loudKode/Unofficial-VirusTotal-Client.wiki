@@ -4,7 +4,7 @@ is an application designed to offer you an alternative solution, by allowing you
 
 The utility then displays the detection results, taking into consideration every antivirus engine provided by the service and notifying you about the name of the found threats. In addition, you can also scan URLs, in order to check a web page for possible malware before you open it in your web browser.
 
-
+# Features
 * asynchronous
 * Scan files
 * Scan URLs
