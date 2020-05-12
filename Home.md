@@ -1,4 +1,6 @@
 
+> Download: [https://github.com/loudKode/Unofficial-VirusTotal-Client/releases](https://github.com/loudKode/Unofficial-VirusTotal-Client/releases)
+
 Analyze suspicious files and URLs to detect types of malware
 is an application designed to offer you an alternative solution, by allowing you to quickly scan only the files that interest you on VirusTotal, which is an online service comprised of a multitude of antivirus scanners. The procedure is as simple as it can be, since all you need to do is select the desired document from your computer and upload it to the aforementioned website.
 
@@ -163,6 +165,7 @@ The utility then displays the detection results, taking into consideration every
 * Tencent (HABO)
 * Yomi Hunter (Yoroi)
 
-![https://i.postimg.cc/hjpmFCT9/Virus-Total-Client-3-Fxcwp-E9-U9.png](https://i.postimg.cc/hjpmFCT9/Virus-Total-Client-3-Fxcwp-E9-U9.png)
+![main-sc](https://i.postimg.cc/gJ9m9Snq/Virus-Total-Client-i-IHS3-MAn-Kq.png)
 
-> Download: [https://github.com/loudKode/Unofficial-VirusTotal-Client/releases](https://github.com/loudKode/Unofficial-VirusTotal-Client/releases)
+![tasks](https://i.postimg.cc/qRdVDN51/Virus-Total-Client-kc9-JMa5-G2a.png)
+
